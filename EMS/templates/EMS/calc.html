@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href="{%static 'EMS/style.css'%}">
+    <title>Calculator</title>
+</head>
+<body>
+    <form method="post"> {%csrf_token%}
+    <h1>Calculater</h1>
+    <label for="a">Enter first number</label>
+    <input type="text" id="a" name="a" value="{{a}}"><br>
+    <label for="b">Enter second number</label>
+    <input type="text" id="b" name="b" value="{{b}}"><br>
+    <label for="res">Result</label>
+    <input type="text" id="res"  value="{{res}}"><br>
+    <button type="submit" name="bsum">Sum</button>
+    <button type="submit" name="bsub">Sub</button>
+    <button type="submit" name="bmul">Mul</button>
+    <button type="submit" name="bdiv">Div</button>
+    <button type="submit" name="brem">Rem</button>
+</form>
+    
+</body>
+</html>
